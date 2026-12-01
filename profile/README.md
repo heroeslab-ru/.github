@@ -9,3 +9,5 @@
 
 ---
 🌐 Сайт проекта: [heroeslab.ru](https://heroeslab.ru)
+---
+Поддержать проект на Boosty: https://boosty.to/heroeslab
